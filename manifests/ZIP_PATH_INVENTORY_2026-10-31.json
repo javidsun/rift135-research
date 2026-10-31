@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "status": "ZIP_MEMBER_PATHS_REVIEWED_SOURCE_BYTES_NOT_MIGRATED",
+  "observed_from": "User-uploaded NASDAQ_files.txt and RIFT_files.txt (path-only inventories); counts are metadata, not data-row audits",
+  "original_verified_sha_receipts": {
+    "nasdaq_ai": {
+      "master": "NASDAQ_AI_MASTER_v1.9.1_SUN_SHADOW_COMPLETE.zip",
+      "sha256": "fc14e40d4e473c113a20a19531cc8f9df6d6e88599885f893a643f04b92d08a7",
+      "paths_in_list": 2430
+    },
+    "rift135": {
+      "master": "RIFT135_Independent_Research_Master_v0.46_2026-10-29_SUN_MARKET.zip",
+      "sha256": "0d380991e864078db73662c8bb4a379f37bf01bdc977e733d75a2e80ee441b10",
+      "paths_in_list": 863
+    }
+  },
+  "inventory_observations": {
+    "nasdaq_ai": {
+      "paths": 2430,
+      "unique_paths": 2430,
+      "python_paths": 83,
+      "embedded_git_files_approx": 820,
+      "zip_files": 25,
+      "bundle_files": 6,
+      "source_root": "NASDAQ_AI_MASTER_v1.8.0/project/src/nasdaq_ai/",
+      "tests_root": "NASDAQ_AI_MASTER_v1.8.0/project/tests/",
+      "sun_bridge": "NASDAQ_AI_MASTER_v1.8.0/project/sun_stage40/shadow_bridge.py"
+    },
+    "rift135": {
+      "paths": 863,
+      "unique_paths": 863,
+      "python_paths": 97,
+      "zip_files": 24,
+      "checkpoints_stage40": 8,
+      "yearly_alpaca_sip_archives": 9,
+      "market_data_root": "07_DATA/ALPACA_SIP_RAW/ANNUAL_ARCHIVES/",
+      "sun_training_root": "02_CODE/STAGE40/",
+      "sun_model": "02_CODE/STAGE40/sun_model.py",
+      "sun_train": "02_CODE/STAGE40/train.py",
+      "sun_tests": "02_CODE/STAGE40/test_stage40.py",
+      "checkpoint_root": "08_DERIVED/STAGE40/checkpoints/"
+    }
+  },
+  "migration_gates": {
+    "1_inventory": "PATH_ONLY_COMPLETE",
+    "2_source_archive_sha": "RECEIPTS_AVAILABLE_LOCAL_REVALIDATION_PENDING",
+    "3_source_content_extraction": "BLOCKED_RUNTIME",
+    "4_license_and_secret_review": "NOT_EXECUTED",
+    "5_github_source_commit": "NOT_EXECUTED",
+    "6_data_vault": "NOT_CONFIGURED",
+    "7_training_validation": "NOT_EXECUTED"
+  },
+  "policy": [
+    "Do not transfer NASDAQ_AI_MASTER_v1.8.0/project/.git to new repository.",
+    "Do not commit historical market data, Alpaca SIP annual ZIPs or checkpoints to GitHub.",
+    "Do not collapse or rewrite older evidence; keep legacy source paths prior to refactoring.",
+    "Do not treat ZIP entries as independent training samples or claim 15.9M file objects.",
+    "Do not treat 2025+ historical data as fresh test data.",
+    "SUN remains SHADOW_ONLY with ensemble weight 0."
+  ]
+}
