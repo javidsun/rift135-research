@@ -1,0 +1,12 @@
+project: RIFT-135
+release: v0.42
+additive_to_prior_rules: true
+horizons: [1,3,5]
+model_roles: [rank_absolute_move, calibrate_absolute_move, predict_signed_return, execute_net_alpha]
+rank_skill_is_not_calibration: true
+risk_utility_is_not_directional_alpha: true
+development_years: [2020,2021,2022,2023,2024]
+repeated_dev_fdr_is_not_independent_validation: true
+holdout_2025_plus: consumed_in_v041_do_not_decode_or_rescore
+live_trading: NO_GO
+required_before_promotion: [fresh_forward_pit_evidence, verified_total_return, real_quotes_and_fills, robust_net_alpha, risk_and_drawdown_gates]

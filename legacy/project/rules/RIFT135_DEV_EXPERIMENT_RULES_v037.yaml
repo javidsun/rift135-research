@@ -1,0 +1,14 @@
+schema_version: 1
+version: v0.37
+status: approved_research_only
+strictly_project: RIFT-135
+holdout_2025_plus: LOCKED_DO_NOT_READ_FOR_RESEARCH
+allowed_dev_years: [2020, 2021, 2022, 2023, 2024]
+forecast_horizons_sessions: [1, 3, 5]
+preregister_before_scoring: true
+experiment_registry_required: true
+multiple_testing_control_required: true
+calibration_claim_requires_probability_forecast_and_independent_oos: true
+fundamental_pit_quarantine: true
+no_real_trading_without_verified_net_alpha_and_execution: true
+preserve_all_old_master_members: true

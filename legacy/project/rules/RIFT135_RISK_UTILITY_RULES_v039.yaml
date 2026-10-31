@@ -1,0 +1,40 @@
+schema_version: 1
+project: RIFT-135
+release: v0.39
+master_policy:
+  canonical_versioned_release: true
+  inherited_members_immutable: true
+  inherited_v038_members: 596
+horizons: [1, 3, 5]
+final_holdout:
+  starts: 2025-01-01
+  status: LOCKED
+  unlock_requires_explicit_user_permission: true
+data:
+  stage33_source: v038_stage32_approved_predictions_only
+  verified_source_sha256: 17c25e95649e03c2469b37eda5bf885ded132664354e9b109362d129901ae478
+  ALFRED: PIT_QUARANTINED
+  NBBO_quotes: NOT_VERIFIED
+  real_dividends: NOT_VERIFIED
+risk_budget_policy:
+  experiment_id: RIFT135-DEV-20261027-05
+  prereg_sha256: ec40106a05c7581645dd49641b29142fbc167527c24cc1b7665f4edaf7ff3a8a
+  horizons: [1, 3, 5]
+  target_abs_move_factor: 0.015
+  prediction_floor: 0.002
+  exposure_min: 0.5
+  exposure_max: 1.5
+  primary_comparators: [cal_vol20, cal_range5]
+  correction: BH6
+  alpha: 0.05
+  require_positive_years: [2022, 2023, 2024]
+  min_ridge_to_comparator_average_exposure_ratio: 0.98
+  result_approved_comparisons: 0
+  result_total_comparisons: 6
+research_status:
+  forecast_magnitude: DEV_POSITIVE_NOT_FINAL_OOS
+  downstream_risk_budget: NOT_PROMOTED
+  directional_alpha: NOT_PROVEN
+  trading: NO_GO
+  disable_ex-post_sizing_optimization: true
+lessons_file: 06_RESEARCH/39_STAGE33_RISK_UTILITY/LEARNINGS_FA.md

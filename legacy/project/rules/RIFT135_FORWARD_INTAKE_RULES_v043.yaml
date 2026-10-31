@@ -1,0 +1,19 @@
+project: RIFT-135
+release: v0.43
+parent: v0.42
+status: research_only
+trading: NO_GO
+model_family_policy: retain_parallel_LogisticRegression_XGBoost_LightGBM_RandomForest
+horizons_trading_days: [1, 3, 5]
+forward_intake:
+  must_have_timezone: true
+  must_precommit_prediction: true
+  disallow_future_features: true
+  disallow_future_quotes: true
+  require_quote_and_cost_evidence: true
+  receipt_authentication: external_required_not_done
+  no_historical_holdout_recycling: true
+no_claims:
+  - tradable_alpha
+  - new_independent_OOS_validation
+  - verified_broker_fills

@@ -1,0 +1,43 @@
+project: RIFT-135-independent
+release: v0.30
+created_date: '2026-10-26'
+status: exploratory_research_only
+horizons: [1, 3, 5]
+lanes:
+  technical:
+    status: empirical_experiment_completed
+    method_arms: [PREVALENCE, PRICE_L2, TECHNICAL_L2, MATH_KERNEL_L2, TECH_REGIME_L2]
+    independent_pattern_families: 8
+    new_event_kernel_note: price_volume_surrogate_not_actual_fundamental_event
+  fundamental:
+    status: no_PIT_admissible_economic_input_yet
+    sample_SEC_events: 10
+    model_eligible_SEC_economic_surprises: 0
+    network_edges_previously_gated: 7
+    model_eligible_network_edges: 0
+    no_fake_zero_values: true
+  fusion:
+    status: blocked_by_evidence_gate
+    allowed_when: original_public_timestamp_and_asof_expectation_and_effective_exposure_verified
+assessments:
+  test_years: '2022-2026-09'
+  novelty: historical_exploratory_not_untouched
+  training_embargo_sessions: 5
+  expected_trade_price: null
+  actual_quote_data: unavailable
+  dividends: not_adjusted
+  splitting: split_only_not_independently_vendor_verified
+  outcomes_missing: reported_not_used_to_filter_prediction_universe
+  direct_pattern_test_multiple_comparisons: BH_24
+  top2_rank_test_multiple_comparisons: BH_12
+never_claim:
+  - true_out_of_sample_prospective_alpha
+  - completed_fundamental_fusion
+  - real_transaction_cost_backtest
+  - practical_trade_executability
+next_data_gates:
+  - SEC_and_issuer_original_first_public_release_timestamps
+  - point_in_time_consensus_vintages_and_company_financial_versions
+  - empirical_exposure_graph_effective_dates_magnitudes
+  - bid_ask_spread_and_action_complete_prices
+  - prospective_untouched_observations

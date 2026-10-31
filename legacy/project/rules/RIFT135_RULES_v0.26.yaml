@@ -1,0 +1,59 @@
+release: v0.26
+release_date: '2026-10-26'
+project: RIFT-135_independent_AEF-T_event_driven
+previous_master: RIFT135_Independent_Research_Master_v0.24_2026-10-26.zip
+scope:
+  symbols: [AAPL, AMD, AMZN, AVGO, GOOGL, META, MSFT, NFLX, NVDA, QQQ, TSLA]
+  trading_session_horizons: [1, 3, 5]
+  separate_from_nasdaq_ai_master: true
+  original_master_files_preserved: 295
+stages:
+  18:
+    title: split_only_corporate_actions_and_daily_panel
+    status: completed_research_dataset_only
+    verified_months: 105
+    raw_rows: 15899465
+    rth_rows: 9364068
+    exchange_sessions: 2198
+    panel_rows: 24178
+    rows_with_1_3_5_future_labels: 21868
+    split_events_issuer_verified: 9
+    missing_corporate_dividends: true
+    independent_vendor_adjusted_crosscheck: false
+  19:
+    title: sec_event_timing_and_graph_evidence
+    status: sec_filing_times_collected_not_trading_approved
+    original_event_count: 10
+    source_sec_timestamps_newly_found: 6
+    original_sec_timestamps_retained: 4
+    sec_acceptance_available: 10
+    first_public_at_verified: 0
+    approved_executable_event_trades: 0
+    graph_edges_retained: 7
+    approved_graph_trading_features: 0
+  20:
+    title: price_only_diagnostic_walk_forward_and_surprise_probe
+    status: completed_negative_or_inconclusive_evidence
+    test_years: [2022, 2023, 2024, 2025, 2026]
+    embargo_sessions: 5
+    horizon_scores_brier:
+      1: {prevalence: 0.25009017, logistic: 0.25125524, shallow_forest: 0.25237529}
+      3: {prevalence: 0.25037894, logistic: 0.25095507, shallow_forest: 0.25146747}
+      5: {prevalence: 0.25065961, logistic: 0.25172176, shallow_forest: 0.25261212}
+    evaluation: probability_of_positive_split_only_close_to_close_return
+    tradable_after_costs: false
+blocked:
+  - full_dividend_and_spinoff_adjustment
+  - provider_split_adjusted_crosscheck
+  - immutable_analyst_consensus_vintage_and_news_publication_time
+  - actual_order_fill_and_cost_model
+  - proven_historical_weighted_economic_graph
+  - unbiased_expanded_event_corpus
+research_decision:
+  status: NO_GO_FOR_EVENT_ALPHA_OR_LIVE_TRADING
+  rationale: No superiority over prevalence baseline; selected 10-event surprise sample not PIT nor conclusive.
+provenance:
+  original_annual_zips: embedded_unchanged_in_master
+  event_sources: original_v0.7_plus_sec_index_crosscheck
+  original_negative_findings: retained
+  human_report: 06_RESEARCH/28_STAGE18_TO_20_PIT_CAUSAL_QC/REPORT_FA.md

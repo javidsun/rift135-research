@@ -1,0 +1,57 @@
+release: v0.27
+date: '2026-10-26'
+project: RIFT-135 independent AEF-T event-driven
+base_master: RIFT135_Independent_Research_Master_v0.26_2026-10-26.zip
+scope:
+  symbols:
+  - AAPL
+  - AMD
+  - AMZN
+  - AVGO
+  - GOOGL
+  - META
+  - MSFT
+  - NFLX
+  - NVDA
+  - QQQ
+  - TSLA
+  horizons:
+  - 1
+  - 3
+  - 5
+stage_21:
+  status: EXECUTED_RESEARCH_DIAGNOSTIC_NO_ALPHA_PROOF
+  panel_rows: 24178
+  predictions_existing: 109956
+  hypothetical_trades_all_scenarios: 46285
+  event_evidence_total: 10
+  event_pit_eligible: 0
+  graph_edges_total: 7
+  graph_edges_pit_eligible: 0
+  unit_tests_passed: 13
+  integration_checks_passed: 9
+  untouched_holdout: false
+  genuine_quotes: false
+  dividends_total_return: false
+  sensitivity_thresholds:
+  - 0.5
+  - 0.55
+  - 0.6
+  cost_bps_per_side:
+  - 0
+  - 2
+  - 5
+  - 10
+  - 25
+decision:
+  trade: NO_GO
+  alpha: NOT_ESTABLISHED
+  next_gate: ACTUAL_PIT_FIRST_PUBLIC_EVENTS_PLUS_QUOTE_AND_ACTIONS_PROVIDER_CROSSCHECK
+evidence:
+  source_master_originals_preserved: true
+  new_external_market_download: false
+  negative_and_positive_results_all_preserved: true
+provenance:
+  stage21_report: 06_RESEARCH/29_STAGE21_EVENT_GRAPH_COST_GATES/REPORT_FA.md
+  machine_audit: 08_DERIVED/STAGE21/STAGE21_AUDIT.json
+  model_source: 02_CODE/STAGE21/stage21.py

@@ -1,0 +1,30 @@
+schema_version: 1
+project: RIFT-135
+release: v0.38
+parent: v0.37
+policy: additive_preserving_ancestry
+research_horizons_sessions:
+- 1
+- 3
+- 5
+no_cross_project_merging: true
+test_data_until: '2024-12-31'
+holdout_since: '2025-01-01'
+holdout_locked: true
+positive_result_scope: RISK_MAGNITUDE_DEV_ONLY
+directional_alpha_status: NOT_PROVEN
+trading_decision: NO_GO
+economic_values_status: PIT_QUARANTINED
+execution_quotes_status: MISSING_CREDENTIALS_AND_REAL_QUOTE_EVIDENCE
+required_tests:
+- CRC
+- SHA256 ancestry
+- source receipts
+- new regressions
+- PIT no admission
+- holdout no access
+preregistrations:
+- 20261027-02
+- 20261027-03
+- 20261027-04
+rule_no_post_hoc_model_selection: true

@@ -1,0 +1,23 @@
+schema_version: 1
+project: RIFT-135
+release: v0.45
+status: DEV_ONLY_NO_TRADING
+allowed_horizons: [1, 3, 5]
+original_four_directional_models_unchanged: [LogisticRegression, XGBoost, LightGBM, RandomForest]
+no_2025_plus_holdout_access: true
+prequential_calibration:
+  train_only_prior_years: true
+  drop_last_trading_dates: 5
+  scale_clip: [0.5, 2.0]
+  primary_metric: daily_paired_MAE
+  family_size: 6
+  correction: Benjamini-Hochberg
+  promotion_on_reused_dev_data: forbidden
+  observed_primary_passes: 0
+scientific_gates:
+  verified_NBBO_and_fills: BLOCKED
+  full_dividend_total_return: BLOCKED
+  PIT_analyst_consensus: BLOCKED
+  PIT_economic_graph: BLOCKED
+  fresh_sealed_forward_cohort: BLOCKED
+  true_RL_behavior_policy_logs: BLOCKED

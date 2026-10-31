@@ -1,0 +1,3 @@
+# RIFT-135 v0.37 — Development-only research rules
+
+All new RIFT-135 experiments must have an immutable preregistration and registry entry, use only 2020–2024 for development, preserve 2025+ holdout, and explicitly distinguish price prediction, calibration, and executable after-cost alpha. Use exactly 1/3/5 NYSE sessions. Macro/ALFRED features stay quarantined until verified public available-at time. Results may be negative; do not select only favorable tests. No model promotion or real trading without independent forward evidence and real cost/quote validation. Archive ancestry is immutable, additive only.

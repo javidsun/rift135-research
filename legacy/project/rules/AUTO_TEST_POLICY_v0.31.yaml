@@ -1,0 +1,24 @@
+schema_version: 1
+project: RIFT-135
+release: v0.31
+horizons_trading_days: [1, 3, 5]
+release_gate:
+  pytest: required
+  monthly_source_sha256_and_rows: required
+  derived_panel_and_label_temporality: required
+  exante_prediction_universe: required
+  fundamental_pit_quarantine: required
+  previous_master_ancestry: required_if_parent_zip_supplied
+  no_active_model_prediction_skill_improvement_claim_without_holdout: true
+statuses:
+  PASS: test passed using available actual source bytes
+  FAIL: verification asserted false or errored
+  BLOCKED: external or historical prerequisite genuinely unavailable
+business_go_decision:
+  current_status: NO_GO_FOR_LIVE_TRADING
+  cannot_be_changed_by_only_passing_code_tests: true
+  needs:
+    - independent_uncontaminated_validation
+    - authenticated_point_in_time_data
+    - real_quote_based_execution_and_total_return_corporate_actions
+    - statistically_and_economically_meaningful_alpha_after_costs

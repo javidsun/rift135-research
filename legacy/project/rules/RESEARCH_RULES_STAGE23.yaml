@@ -1,0 +1,30 @@
+release: v0.29
+rules:
+- approved: true
+  id: RIFT135-23-EXANTE
+  text: Inference universe determined by decision-time features, never future target
+    availability
+- approved: true
+  id: RIFT135-23-CENSOR
+  text: Missing future price endpoints are unknown outcomes, not zero or winning trades
+- approved: true
+  id: RIFT135-23-HORIZONS
+  values:
+  - 1
+  - 3
+  - 5
+- approved: false
+  id: RIFT135-23-MODELS
+  status: diagnostics_not_fixed_production
+  values:
+  - LOGISTIC_L2
+  - RF_SHALLOW
+  - TRAIN_PREVALENCE
+- approved: false
+  id: RIFT135-23-ALPHA
+  status: HYPOTHESIS_UNVERIFIED
+  text: RF 1d exploratory excess return; no independent replication or tradeable cost
+    proof
+- approved: true
+  id: RIFT135-23-RAW
+  text: Prior raw member bytes and SHA256 preserved

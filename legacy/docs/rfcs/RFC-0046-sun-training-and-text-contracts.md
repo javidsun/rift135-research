@@ -1,0 +1,15 @@
+# RFC-0046 — Reproducible SUN market training and staged text integration
+Date: 2026-10-29. Status: market experiment implemented; text/distillation proposals remain untrained.
+
+Entry points: `02_CODE/STAGE40/data_pipeline.py`, `train.py`, `sun_model.py`, `contracts.py`, `summarize.py`, `test_stage40.py`. Outputs: `08_DERIVED/STAGE40`. NPZ weights use allow_pickle=False. Four comparator checkpoints are joblib, trusted local research artifacts only. Feature schema and horizon identity are checked at load. Inference requires exact features, finite values and a preceding cutoff; emits SHADOW_ONLY, weight=0 and execution_eligible=false. Data lineage, raw receipts, environment, preprocessing and preregistration are stored.
+
+Future text interface requires document SHA, cited source span, entity, event type, economic quantity nullable, trustworthy available_at, frozen teacher model/prompt hashes, human review and gold split. Graph edge additionally requires directional entities, source, effective interval and economically interpretable verified weight/units. `contracts.py` rejects unreviewed/future/incomplete records; v0.1 rejects all text/graph inputs even when well formed.
+
+Stage41 sequence:
+1. Inventory licensed SEC/company documents with original published/received/available times, immutable raw bytes and source rights; do not invent timestamps from fiscal period end.
+2. Define event/entity/relation taxonomy and annotation manual; pilot 200 documents/at least 500 evidence spans, human-review every gold record. This is a target, not an existing corpus count. Deduplicate near-identical filings/amendments; group issuer, document and event across chronological train/dev/test. Keep the final test inaccessible to teacher prompt/model selection.
+3. Freeze teacher ID, prompt, schema and cost log. Teacher may use only supplied document evidence, never future returns or unsupported knowledge; abstain on missing economics. Maintain teacher-human disagreement and adjudication logs.
+4. Benchmark deterministic rules and a small pretrained financial text encoder before selecting an SLM. Distill evidence extraction using supervised labels and teacher distributions only where supported and human-approved. Save actual student weights, tokenizer/version, data hashes, train curves and reproducible evaluation.
+5. Metrics: entity/event/relation micro+macro F1, exact evidence-span precision, unsupported-field hallucination rate, time-validity failures, abstention coverage/error, calibration, latency. Predeclare acceptance thresholds after the pilot but before the sealed evaluation; no guaranteed outcome.
+6. Freeze SLM. Compare market-only vs market+verified events on the SAME chronological cohort and target. Graph remains excluded until edges clear economic/time gates. Reused 2020–24 is exploratory; 2025+ remains consumed, never fresh. Begin a genuinely forward frozen cohort for independent claims.
+7. Market feedback means offline retraining after label maturity, version review and shadow audit. RL remains policy/position sizing, blocked until real states/actions/rewards, costs, NBBO and behavior policy support exist.

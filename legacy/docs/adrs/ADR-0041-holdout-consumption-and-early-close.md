@@ -1,0 +1,3 @@
+# ADR-0041 — Frozen 2025+ Holdout and Early-Close Reconciliation
+
+**Accepted for archival evidence only; trading NO-GO.** Parent v0.40 preserved. We keep both prereg versions, first-score output and post-score calendar QA amendment. Source of truth for RTH is verified monthly 1min bars combined with 2025 official 13:00 NYSE early closes. The original test dataset is consumed. Ridge matched exposure 1/3-day risk results remain research-positive after repair, but sample is no longer a fully pristine one-shot confirmation because data-integrity change followed viewing initial scores. Net alpha has not been proven.
