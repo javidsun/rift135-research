@@ -1,0 +1,52 @@
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*
+secrets/
+**/secrets/
+**/credentials/
+# Raw and derived market datasets
+data/raw/
+data/derived/
+data/private/
+datasets/raw/
+datasets/derived/
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.arrow
+*.jsonl
+*.sqlite
+*.db
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+*.onnx
+*.safetensors
+# Archives and binaries
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.gz
+*.bin
+# Local runtime/cache
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.dvc/cache/
+.dvc/config.local
+.DS_Store
