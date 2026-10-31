@@ -1,0 +1,49 @@
+{
+  "date_utc": "2026-10-31",
+  "scope": "SOURCE_ONLY_ENGINEERING_NOT_MARKET_TRAINING",
+  "commands": [
+    {
+      "command": "/workspace/scratch/a92a4fc72cde/migration/venv/bin/python tools/validate_migration.py",
+      "cwd": "/workspace/scratch/a92a4fc72cde/migration/repos/rift135-research",
+      "exit_code": 0,
+      "status": "PASS",
+      "output_file": "tracked-safety.txt",
+      "output": "PASS tracked-file safety, syntax and byte identity: 148 legacy files\n"
+    },
+    {
+      "command": "/workspace/scratch/a92a4fc72cde/migration/venv/bin/python tools/run_source_tests.py",
+      "cwd": "/workspace/scratch/a92a4fc72cde/migration/repos/rift135-research",
+      "exit_code": 0,
+      "status": "PASS",
+      "output_file": "unit-suite.txt",
+      "output": ".sssssss...ss.s........................                                  [100%]\n29 passed, 10 skipped in 1.05s\n"
+    }
+  ],
+  "zip_audit": "PASS",
+  "legacy_python_compilation": {
+    "status": "PASS",
+    "files": 69
+  },
+  "shell_syntax": {
+    "status": "PASS",
+    "files": 1
+  },
+  "security": "No candidate secrets or restricted binaries found; regex coverage is limited. See SOURCE_MIGRATION.md.",
+  "historical_training": {
+    "status": "BLOCKED",
+    "reason": "Market data, original checkpoints, registries and full historical artifacts absent."
+  },
+  "full_legacy_suite": {
+    "status": "BLOCKED",
+    "reason": "Missing configs/schemas/reports/datasets; only named offline tests run."
+  },
+  "historical_source_scripts": {
+    "status": "SKIPPED",
+    "reason": "No ingestion, release-builder or market training script invoked."
+  },
+  "environment_creation": {
+    "command": "python -m venv --system-site-packages migration/venv; migration/venv/bin/python -m pip install pytest==9.2.0 xgboost==3.4.1 lightgbm==4.7.0 exchange_calendars==4.13.2 jsonschema",
+    "status": "PASS",
+    "note": "Isolated venv reuses preinstalled scientific packages; exact versions in ENVIRONMENT.json. CI requirements are explicit."
+  }
+}

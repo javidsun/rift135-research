@@ -1,0 +1,497 @@
+{
+  "rift135-research/legacy/02_CODE/download_aeft_data.py": [
+    "__future__",
+    "argparse",
+    "csv",
+    "datetime",
+    "hashlib",
+    "json",
+    "os",
+    "pathlib",
+    "re",
+    "sys",
+    "time",
+    "urllib",
+    "zoneinfo"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE18_TO_20/exploratory_surprise.py": [
+    "numpy",
+    "pathlib",
+    "scipy",
+    "zipfile"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE18_TO_20/oos_diagnostics.py": [
+    "csv",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "sklearn"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE18_TO_20/pipeline.py": [
+    "__future__",
+    "collections",
+    "csv",
+    "datetime",
+    "exchange_calendars",
+    "pandas",
+    "pathlib",
+    "zoneinfo"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE18_TO_20/rebuild_event_ledger.py": [
+    "argparse",
+    "pathlib",
+    "pipeline"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE18_TO_20/tests/test_pipeline.py": [
+    "collections",
+    "csv",
+    "datetime",
+    "json",
+    "pathlib",
+    "pipeline",
+    "sys"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE21/stage21.py": [
+    "argparse",
+    "collections",
+    "datetime",
+    "pandas",
+    "pathlib"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE21/tests/test_stage21.py": [
+    "csv",
+    "pathlib",
+    "stage21"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE21/tests/integration_audit.py": [
+    "csv",
+    "pathlib"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE22/stage22_cross_sectional.py": [
+    "argparse",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "statsmodels"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE22/test_stage22.py": [
+    "importlib",
+    "numpy",
+    "pandas"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE23/research_stage23.py": [
+    "json",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "scipy",
+    "statsmodels"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE23/corrected_predictions.py": [
+    "argparse",
+    "numpy",
+    "pathlib",
+    "sklearn"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE23/repair_and_test.py": [
+    "json",
+    "numpy",
+    "pathlib",
+    "statsmodels"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE23/beta_regression_stage23.py": [
+    "pandas",
+    "pathlib"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE23/fast_placebo.py": [
+    "numpy",
+    "pathlib"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE23/run_from_master.py": [
+    "argparse",
+    "pandas",
+    "pathlib"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE24/stage24_parallel_research.py": [
+    "argparse",
+    "datetime",
+    "numpy",
+    "pathlib",
+    "sklearn",
+    "statsmodels"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE24/pattern_event_study.py": [
+    "argparse",
+    "datetime",
+    "numpy",
+    "pathlib",
+    "stage24_parallel_research",
+    "statsmodels"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE24/build_master_v030.py": [
+    "pathlib",
+    "zipfile"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE24/tests/test_stage24.py": [
+    "numpy",
+    "os",
+    "pathlib",
+    "pattern_event_study",
+    "stage24_parallel_research"
+  ],
+  "rift135-research/legacy/02_CODE/AUTO_QA/automated_research_gate.py": [
+    "__future__",
+    "argparse",
+    "datetime",
+    "numpy",
+    "pandas",
+    "pathlib"
+  ],
+  "rift135-research/legacy/02_CODE/AUTO_QA/test_automated_gate.py": [
+    "automated_research_gate",
+    "hashlib",
+    "io",
+    "pathlib",
+    "sys"
+  ],
+  "rift135-research/legacy/02_CODE/AUTO_QA/strict_research_gate.py": [
+    "__future__",
+    "argparse",
+    "datetime",
+    "numpy",
+    "pandas",
+    "pathlib"
+  ],
+  "rift135-research/legacy/02_CODE/INGEST/fetch_evidence_v035.py": [
+    "os"
+  ],
+  "rift135-research/legacy/02_CODE/INGEST/test_fetch_evidence_v035.py": [
+    "fetch_evidence",
+    "json",
+    "sys",
+    "unittest"
+  ],
+  "rift135-research/legacy/02_CODE/INGEST/fetch_evidence_v036.py": [
+    "os"
+  ],
+  "rift135-research/legacy/02_CODE/INGEST/test_fetch_evidence_v036.py": [
+    "argparse",
+    "datetime",
+    "importlib",
+    "json",
+    "os",
+    "pathlib",
+    "sys",
+    "tempfile",
+    "unittest",
+    "urllib"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE31/build_master_v037.py": [
+    "argparse",
+    "pathlib"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE31/dev_only_experiment.py": [
+    "__future__",
+    "argparse",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "scipy",
+    "sklearn",
+    "yaml"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE31/test_dev_only_experiment.py": [
+    "hashlib",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "pytest",
+    "yaml"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE32/build_master_v038.py": [
+    "__future__",
+    "argparse",
+    "pathlib"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE32/stage32_experiment.py": [
+    "__future__",
+    "argparse",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "scipy",
+    "yaml"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE32/stage32_risk_experiment.py": [
+    "__future__",
+    "argparse",
+    "numpy",
+    "pathlib",
+    "scipy",
+    "sklearn",
+    "stage32_experiment",
+    "yaml"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE32/stage32_risk_robustness.py": [
+    "argparse",
+    "numpy",
+    "pathlib",
+    "stage32_experiment",
+    "stage32_risk_experiment",
+    "yaml"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE32/test_stage32.py": [
+    "hashlib",
+    "numpy",
+    "pathlib",
+    "stage32_experiment",
+    "stage32_risk_experiment",
+    "yaml"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE33/stage33_risk_budget.py": [
+    "__future__",
+    "argparse",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "scipy",
+    "yaml"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE33/test_stage33.py": [
+    "math",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "pytest",
+    "stage33_risk_budget",
+    "zipfile"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE33/create_figures_and_report.py": [
+    "matplotlib",
+    "pandas",
+    "pathlib"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE33/build_master_v039.py": [
+    "__future__",
+    "argparse",
+    "hashlib",
+    "pathlib"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE34/build_master_v040.py": [
+    "__future__",
+    "argparse",
+    "pathlib"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE34/create_stage34_report.py": [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "yaml"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE34/stage34_exposure_match.py": [
+    "__future__",
+    "argparse",
+    "io",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "scipy",
+    "yaml"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE34/test_stage34.py": [
+    "io",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "pytest",
+    "stage34_exposure_match"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE35/build_master_v041.py": [
+    "json",
+    "pathlib"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE35/create_release_docs.py": [
+    "matplotlib",
+    "pandas",
+    "pathlib",
+    "yaml"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE35/holdout_v041.py": [
+    "__future__",
+    "datetime",
+    "io",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "scipy",
+    "sklearn",
+    "stage32_experiment",
+    "stage32_risk_experiment",
+    "stage34_exposure_match",
+    "yaml"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE35/test_stage35.py": [
+    "holdout_v041",
+    "io",
+    "numpy",
+    "pathlib",
+    "stage32_experiment",
+    "stage34_exposure_match"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE36/build_master_v042.py": [
+    "__future__",
+    "hashlib",
+    "pathlib"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE36/stage36_qa.py": [
+    "__future__",
+    "io",
+    "numpy",
+    "pathlib",
+    "scipy",
+    "stage32_experiment",
+    "statsmodels"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE36/stage36_rank_calibration.py": [
+    "__future__",
+    "argparse",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "scipy",
+    "yaml"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE36/stage36_static_prior.py": [
+    "argparse",
+    "pandas",
+    "pathlib",
+    "stage36_rank_calibration"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE36/test_stage36.py": [
+    "numpy",
+    "pandas",
+    "pathlib",
+    "pytest",
+    "stage36_rank_calibration",
+    "sys"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE36/test_stage36_static.py": [
+    "numpy",
+    "pathlib",
+    "stage36_static_prior",
+    "sys"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE37/forward_gate.py": [
+    "argparse",
+    "collections",
+    "datetime",
+    "json",
+    "pathlib"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE37/test_forward_gate.py": [
+    "forward_gate",
+    "json",
+    "unittest"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE38/offline_rl_gate.py": [
+    "collections",
+    "datetime",
+    "json",
+    "math"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE38/test_offline_rl_gate.py": [
+    "offline_rl_gate",
+    "unittest"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE39/build_master_v045.py": [
+    "__future__",
+    "hashlib",
+    "independent_qa",
+    "pathlib"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE39/independent_qa.py": [
+    "__future__",
+    "argparse",
+    "csv",
+    "numpy",
+    "pandas",
+    "pathlib"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE39/stage39_prequential_calibration.py": [
+    "__future__",
+    "argparse",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "scipy",
+    "yaml"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE39/test_stage39.py": [
+    "io",
+    "json",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "pytest",
+    "stage39_prequential_calibration"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE40/build_release.py": [
+    "argparse",
+    "pathlib"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE40/contracts.py": [
+    "datetime"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE40/data_pipeline.py": [
+    "argparse",
+    "exchange_calendars",
+    "hashlib",
+    "numpy",
+    "pandas",
+    "pathlib"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE40/summarize.py": [
+    "argparse",
+    "json",
+    "numpy",
+    "pandas",
+    "pathlib"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE40/sun_model.py": [
+    "argparse",
+    "data_pipeline",
+    "hashlib",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "scipy"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE40/test_stage40.py": [
+    "contracts",
+    "data_pipeline",
+    "json",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "pytest",
+    "scipy",
+    "sklearn",
+    "sun_model",
+    "train"
+  ],
+  "rift135-research/legacy/02_CODE/STAGE40/train.py": [
+    "argparse",
+    "data_pipeline",
+    "joblib",
+    "lightgbm",
+    "numpy",
+    "os",
+    "pandas",
+    "pathlib",
+    "scipy",
+    "sklearn",
+    "sun_model",
+    "xgboost"
+  ]
+}

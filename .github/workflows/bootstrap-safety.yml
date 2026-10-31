@@ -1,26 +1,17 @@
-name: bootstrap-safety
-on:
-  push:
-  pull_request:
+name: source-safety
+on: [push, pull_request]
 permissions:
   contents: read
 jobs:
-  metadata-safety:
+  source-validation:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - name: Validate migration manifest and repository safety
-        shell: bash
-        run: |
-          python3 - <<'PY'
-          import json
-          from pathlib import Path
-          manifest = json.loads(Path('manifests/MASTER_RELEASES.json').read_text())
-          assert manifest['status'] == 'REFERENCES_ONLY_NOT_MIGRATED'
-          for data in manifest['canonical_masters'].values():
-              assert len(data['sha256']) == 64
-          forbidden = ('.zip', '.parquet', '.npz', '.pkl', '.joblib', '.sqlite', '.safetensors')
-          committed = [p for p in Path('.').rglob('*') if p.is_file() and '.git' not in p.parts]
-          assert not any(p.suffix.lower() in forbidden for p in committed), 'Unexpected binary asset in Git'
-          print('Bootstrap metadata check passed. No model-training claim.')
-          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python tools/validate_migration.py
+      - run: python -m pip install -r requirements-ci.txt
+      - run: python tools/run_source_tests.py

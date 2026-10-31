@@ -1,0 +1,13 @@
+{
+  "status": "STAGED_FOR_REVIEW",
+  "counts": {
+    "nasdaq": {
+      "source_files": 182,
+      "withheld_candidates": 0
+    },
+    "rift": {
+      "source_files": 148,
+      "withheld_candidates": 0
+    }
+  }
+}

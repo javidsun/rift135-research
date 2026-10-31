@@ -1,3 +1,5 @@
+> Historical bootstrap runbook. Source migration progress and exact limitations now appear in SOURCE_MIGRATION.md; older NOT_EXECUTED statements below describe the bootstrap state.
+
 # Research Nazdaq AI — controlled migration runbook
 
 ## Purpose and status
@@ -36,3 +38,4 @@ Use DVC only after selecting storage explicitly authorized by data rights. A DVC
 
 ## Next action
 Download both exact Masters to a trusted machine, verify SHA-256, and run an independent **read-only, recursive archive inventory** with a file/size/hash manifest before staging any extracted source. Until this is done, Git contains only scaffold and source receipts.
+
