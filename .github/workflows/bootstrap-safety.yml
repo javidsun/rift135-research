@@ -15,4 +15,5 @@ jobs:
           cache-dependency-path: requirements-ci.txt
       - run: python tools/validate_migration.py
       - run: python -m pip install -r requirements-ci.txt
+      - run: python -m pytest -q tests/test_stage40_synthetic_contract.py
       - run: python tools/run_source_tests.py
