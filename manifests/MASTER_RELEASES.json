@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0.0",
+  "status": "REFERENCES_ONLY_NOT_MIGRATED",
+  "canonical_masters": {
+    "rift135": {
+      "library_path": "/RIFT135/Archive_2026-10-25/RIFT135_Independent_Research_Master_v0.46_2026-10-29_SUN_MARKET.zip",
+      "sha256": "0d380991e864078db73662c8bb4a379f37bf01bdc977e733d75a2e80ee441b10",
+      "bytes": 451566720,
+      "member_count_reported": 863
+    },
+    "nasdaq_ai": {
+      "library_path": "/NASDAQ_AI_Master/NASDAQ_AI_MASTER_v1.9.1_SUN_SHADOW_COMPLETE.zip",
+      "sha256": "fc14e40d4e473c113a20a19531cc8f9df6d6e88599885f893a643f04b92d08a7",
+      "bytes": 251054440,
+      "member_count_reported": 2430
+    }
+  },
+  "sun": {
+    "version": "0.1",
+    "mode": "SHADOW_ONLY",
+    "ensemble_weight": 0,
+    "checkpoint_inside_rift_master": "08_DERIVED/STAGE40/checkpoints/SUN_v0.1_final_2024.npz",
+    "checkpoint_sha256": "bcd501e9a6734b2c63ac4b064b8af9222fe9a09071272d18e2b6ee4be30f9750",
+    "directional_advantage": "NOT_DEMONSTRATED"
+  },
+  "notice": "References were transcribed from prior verified project receipts; archive members not independently extracted or recomputed during this GitHub bootstrap."
+}
