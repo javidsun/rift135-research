@@ -1,0 +1,28 @@
+schema_version: 1
+project: RIFT135_independent
+release: v0.35
+preserve_master: true
+merge_into_nasdaq_ai_master: forbidden_without_explicit_user_approval
+allowed_horizons_trading_sessions: [1,3,5]
+four_model_families: [logistic_regression,xgboost,lightgbm,random_forest]
+all_raw_data_immutable: true
+require_sha256_per_download: true
+require_known_at_before_decision: true
+require_release_time_for_intraday: true
+unknown_clock_policy: quarantine_or_next_safe_session
+macro_revisions: never_backdate_last_vintage
+require_actual_after_publication: true
+require_consensus_created_before_publication: true
+reconstructed_consensus_as_historical_ground_truth: forbidden
+execution:
+ require_valid_nbbo: true
+ require_pagination_complete: true
+ account_for_spread_slippage_fees_dividends: true
+ predicted_fill_is_not_actual_fill: true
+validation:
+ prequential: true
+ purged_walk_forward: true
+ calibrate_on_independent_matured_labels: true
+ holdout_2025_plus_locked_for_original_nasdaq_ai_project: true
+ multiple_testing: true
+ trading_gate: NO_GO

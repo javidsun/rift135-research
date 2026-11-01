@@ -1,0 +1,13 @@
+project: RIFT-135
+release: v0.44
+parent: v0.43
+status: research_only
+trading: NO_GO
+models_parallel: [LogisticRegression, XGBoost, LightGBM, RandomForest]
+horizons_trading_days: [1, 3, 5]
+rl_overlay: experimental_only
+rl_training_done: false
+new_market_data: false
+new_independent_oos: false
+required_gates: [immutable_forward_capture, verified_quotes, true_asof_features, dividends_and_splits, net_execution_costs, behavioral_support, valid_sequential_ope, sealed_future_evaluation]
+forbid: [synthetic_as_alpha, reused_holdout_as_new_oos, same_bar_fill_assumption, unverified_graph_as_feature, revised_vintage_as_historical_publication]

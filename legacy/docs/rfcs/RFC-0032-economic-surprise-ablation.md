@@ -1,0 +1,1 @@
+RFC-0032 — E1 preregistration draft. Compare A0 OHLCV vs A1 plus PIT historical earnings surprise for QQQ 1/3/5-session horizons on matched chronological samples; independently fit calibration only on prior matured OOF observations. No results or deployment claims; execute only after verified consensus data acquisition.

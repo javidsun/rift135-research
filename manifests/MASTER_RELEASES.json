@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "status": "REFERENCES_ONLY_NOT_MIGRATED",
+  "status": "SOURCE_ONLY_MIGRATED",
   "canonical_masters": {
     "rift135": {
       "library_path": "/RIFT135/Archive_2026-10-25/RIFT135_Independent_Research_Master_v0.46_2026-10-29_SUN_MARKET.zip",
@@ -23,5 +23,5 @@
     "checkpoint_sha256": "bcd501e9a6734b2c63ac4b064b8af9222fe9a09071272d18e2b6ee4be30f9750",
     "directional_advantage": "NOT_DEMONSTRATED"
   },
-  "notice": "References were transcribed from prior verified project receipts; archive members not independently extracted or recomputed during this GitHub bootstrap."
+  "notice": "Canonical Master identities remain declared references. Source-only ZIP bytes were independently audited; full Masters were not revalidated. See SOURCE_MIGRATION.json."
 }

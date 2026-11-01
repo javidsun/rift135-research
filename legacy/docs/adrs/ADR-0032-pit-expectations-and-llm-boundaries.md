@@ -1,0 +1,1 @@
+ADR-0032 — PIT evidence first. Status: Accepted as research policy. Commercial consensus must not be called downloaded until actual licensed immutable snapshots are verified. Teacher/Student outputs cannot be used as labels or historical facts without original-source timestamps. No RIFT-to-NASDAQ Master merge without explicit approval.

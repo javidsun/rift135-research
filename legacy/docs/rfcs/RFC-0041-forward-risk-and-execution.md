@@ -1,0 +1,3 @@
+# RFC-0041 — Convert Risk Forecast Evidence to Forward Execution Research
+
+**Goal:** Evaluate risk forecasting and net alpha strictly across 1/3/5 sessions without holdout reuse. Preserve v0.37–v0.40 negatives. Freeze Ridge model and weight constraints. Future forward data begins after 2026-09-30; collect authenticated historical SIP NBBO near assumed entry/exit, dividends and split adjustments with PIT; pre-register transaction costs, tail loss, drawdown and live-free paper execution. No automatic capital trading. Retain signed outcomes, partial data gates and all failure receipts in Markdown and YAML. No data source access claim without data receipts.

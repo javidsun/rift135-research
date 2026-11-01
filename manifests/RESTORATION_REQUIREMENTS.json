@@ -1,0 +1,69 @@
+{
+  "status": "NOT_IN_GIT",
+  "note": "Missing is distinct from excluded: these files were not present in the source-only attachment. No storage upload or licensing grant is implied.",
+  "artifacts": [
+    {
+      "path": "07_DATA/ALPACA_SIP_RAW/ANNUAL_ARCHIVES/RIFT135_Alpaca_SIP_2020.zip",
+      "sha256": null,
+      "bytes": null,
+      "provenance": "Declared canonical RIFT Master",
+      "restore": "Authorized local research environment only; verify Master hash, nested receipts and entitlements before extraction."
+    },
+    {
+      "path": "07_DATA/ALPACA_SIP_RAW/ANNUAL_ARCHIVES/RIFT135_Alpaca_SIP_2021.zip",
+      "sha256": null,
+      "bytes": null,
+      "provenance": "Declared canonical RIFT Master",
+      "restore": "Authorized local research environment only; verify Master hash, nested receipts and entitlements before extraction."
+    },
+    {
+      "path": "07_DATA/ALPACA_SIP_RAW/ANNUAL_ARCHIVES/RIFT135_Alpaca_SIP_2022.zip",
+      "sha256": null,
+      "bytes": null,
+      "provenance": "Declared canonical RIFT Master",
+      "restore": "Authorized local research environment only; verify Master hash, nested receipts and entitlements before extraction."
+    },
+    {
+      "path": "07_DATA/ALPACA_SIP_RAW/ANNUAL_ARCHIVES/RIFT135_Alpaca_SIP_2023.zip",
+      "sha256": null,
+      "bytes": null,
+      "provenance": "Declared canonical RIFT Master",
+      "restore": "Authorized local research environment only; verify Master hash, nested receipts and entitlements before extraction."
+    },
+    {
+      "path": "07_DATA/ALPACA_SIP_RAW/ANNUAL_ARCHIVES/RIFT135_Alpaca_SIP_2024.zip",
+      "sha256": null,
+      "bytes": null,
+      "provenance": "Declared canonical RIFT Master",
+      "restore": "Authorized local research environment only; verify Master hash, nested receipts and entitlements before extraction."
+    },
+    {
+      "path": "08_DERIVED/STAGE40/checkpoints/SUN_v0.1_final_2024.npz",
+      "sha256": "bcd501e9a6734b2c63ac4b064b8af9222fe9a09071272d18e2b6ee4be30f9750",
+      "bytes": null,
+      "provenance": "Bootstrap MASTER_RELEASES.json; not independently rehashed",
+      "restore": "Read only from verified canonical RIFT Master; no Git/LFS upload."
+    },
+    {
+      "path": "08_DERIVED/STAGE40/{QQQ_DAILY.csv,FEATURE_LABEL_PANEL.csv,RAW_RECEIPTS.csv,ALL_PREDICTIONS.csv,CALIBRATORS.csv,MODEL_REGISTRY.json}",
+      "sha256": null,
+      "bytes": null,
+      "provenance": "References in legacy Stage40 tests",
+      "restore": "Restore verified artifacts or reproduce offline from authorized 2020-2024 inputs."
+    },
+    {
+      "path": "project/configs/ and project/schemas/",
+      "sha256": null,
+      "bytes": null,
+      "provenance": "NASDAQ code references; absent in attachment",
+      "restore": "Recover from verified NASDAQ Master without inventing configuration."
+    },
+    {
+      "path": "project/reports/g3/run_20261017T212507_8119/python_real_e2e.json",
+      "sha256": null,
+      "bytes": null,
+      "provenance": "NASDAQ test_g3_1_diagnostics.py reference",
+      "restore": "Restore audit evidence locally after security review."
+    }
+  ]
+}

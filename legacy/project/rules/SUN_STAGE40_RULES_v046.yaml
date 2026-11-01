@@ -1,0 +1,28 @@
+schema_version: 1
+release: v0.46
+user_approved:
+  model_name: SUN
+  fifth_independent_model: true
+  four_parallel_families: [LogisticRegression, XGBoost, LightGBM, RandomForest]
+  horizons: [1, 3, 5]
+  mode: SHADOW_ONLY
+  ensemble_weight: 0
+  independent_master_histories: true
+  preserve_old_members_byte_identical: true
+  2025_plus_not_fresh_holdout: true
+implemented_experiment:
+  model: SUN_MARKET_ONLY_v0.1
+  symbol: QQQ
+  target: gross_price_0935_open_to_hth_session_close
+  source_years: [2020, 2021, 2022, 2023, 2024]
+  text_graph_macro: excluded
+  calibration: evaluate_raw_and_calibrated_separately_no_auto_promotion
+  actual_historical_arrival_vintages: unavailable
+  live_trading: forbidden
+hypotheses_not_approved_facts:
+  directional_edge: rejected_by_current_development_comparison
+  risk_skill: exploratory_no_independent_confirmation
+  mathematical_novelty: not_claimed
+  financial_slm: not_trained
+  rl: not_trained_or_evaluated
+precedence: current_user_instructions_supersede_older_naming_or_mandatory_calibration_assumptions

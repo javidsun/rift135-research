@@ -1,0 +1,102 @@
+schema_version: '1.0'
+research: RIFT-135 / AEF-T
+release: '0.20'
+date: '2026-10-26'
+scope:
+  horizons_trading_sessions:
+  - 1
+  - 3
+  - 5
+  asset_universe_requested:
+  - AAPL
+  - AMD
+  - AMZN
+  - AVGO
+  - GOOGL
+  - META
+  - MSFT
+  - NFLX
+  - NVDA
+  - TSLA
+  - QQQ
+  start: '2018-01-01'
+  end: '2026-09-30'
+market_data:
+  provider: Alpaca
+  feed: sip
+  timeframe: 1Min
+  adjustment: raw
+  availability: VERIFIED_USER_UPLOADED_AND_ARCHIVED_IN_MASTER
+  num_annual_archives: 9
+  num_monthly_csv: 105
+  num_rows: 15899465
+  observed_0935_pairs: 24153
+  expected_0935_pairs: 24178
+  regular_session_rows: 9364068
+  expected_regular_minutes: 9393780
+  qc_errors: 0
+  missing_0935_by_symbol:
+    GOOGL: 3
+    MSFT: 2
+    NFLX: 2
+    QQQ: 2
+    AMD: 2
+    AMZN: 2
+    AAPL: 2
+    TSLA: 2
+    NVDA: 2
+    AVGO: 4
+    META: 2
+  original_archive_paths:
+  - 07_DATA/ALPACA_SIP_RAW/ANNUAL_ARCHIVES/RIFT135_Alpaca_SIP_2018.zip
+  - 07_DATA/ALPACA_SIP_RAW/ANNUAL_ARCHIVES/RIFT135_Alpaca_SIP_2019.zip
+  - 07_DATA/ALPACA_SIP_RAW/ANNUAL_ARCHIVES/RIFT135_Alpaca_SIP_2020.zip
+  - 07_DATA/ALPACA_SIP_RAW/ANNUAL_ARCHIVES/RIFT135_Alpaca_SIP_2021.zip
+  - 07_DATA/ALPACA_SIP_RAW/ANNUAL_ARCHIVES/RIFT135_Alpaca_SIP_2022.zip
+  - 07_DATA/ALPACA_SIP_RAW/ANNUAL_ARCHIVES/RIFT135_Alpaca_SIP_2023.zip
+  - 07_DATA/ALPACA_SIP_RAW/ANNUAL_ARCHIVES/RIFT135_Alpaca_SIP_2024.zip
+  - 07_DATA/ALPACA_SIP_RAW/ANNUAL_ARCHIVES/RIFT135_Alpaca_SIP_2025.zip
+  - 07_DATA/ALPACA_SIP_RAW/ANNUAL_ARCHIVES/RIFT135_Alpaca_SIP_2026.zip
+previous_release:
+  version: '0.19'
+  file_count: 249
+  all_entry_bytes_preserved: true
+research_gate:
+  signal_alpha_proven: false
+  formal_backtest: NO_GO
+  reason:
+  - raw split/dividend adjustment required
+  - historical point-in-time event expectations absent
+  - cost and executable fill model not validated
+  - historical tradable universe not reconstructed
+not_included:
+- new analyst consensus
+- new point-in-time news and SEC relationship dataset
+- raw executable bid ask quotes
+- full historical NASDAQ-100 constituent universe
+provenance:
+  original_annual_archive_sha256:
+    '2018': dded16118d5a9f9f8bac9aa0c9cd5ae14ef910111889c2f9887a9ee8b241db55
+    '2019': 6be8a198752cb32b5b50adb8a016a99cacf74799d7a6c4af4e0858f3d2c0e1dc
+    '2020': 7ac89cef4698b63dceaaff3cee96ef8d71d8c303ebda09fb3172cde6b35e24af
+    '2021': 7dc65e06391a03697ec0620ff21ee4a2517729601602929393ab73e5948458e9
+    '2022': 91554a83d614fcb1ce4f527c6e2eb3e23a6a8007111da666c20b3cfe6ed926cb
+    '2023': 15998410aa6b9620a99bfd3aa5e6067b3c5817daa956f54e256475d07644a968
+    '2024': d95cef8b07fecbd4ef866f6540d6b69cf3e08da87f6a87c99f86f28e4e660a71
+    '2025': 78c81980eda2e5b07725fb2450849cd8cd6687ebfb175514d2dd8af6eca023df
+    '2026': 7376e66de62f16b06b6784d7671ba734bbe7c280ad51b5e0177039264daca6d3
+  unmodified_prior_master: RIFT135_Independent_Research_Master_v0.19_2026-10-26.zip
+questions_and_corrections:
+- id: Q-v020-001
+  issue: Are we storing actual bytes in Master, not only manifests?
+  answer: Yes, 9 original yearly ZIPs embedded, each with CSV, receipts, yearly manifest.
+  status: VERIFIED
+- id: C-v020-002
+  issue: Why Jul/Aug/Sep 2024 old/new raw file checksums differ?
+  answer: Byte order of rows differs; multisets of literal CSV rows identical for
+    all 502646 records.
+  status: VERIFIED
+- id: Q-v020-003
+  issue: Do 15989465 bars imply validated profitable predictions?
+  answer: No, independent event labels and leakage-safe out of sample remain missing.
+  status: EXPLICIT_NO_GO

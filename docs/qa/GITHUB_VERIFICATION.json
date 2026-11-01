@@ -1,0 +1,14 @@
+{
+  "commit": "51e79b05ab06b1a801032cf1a5988e907e770c25",
+  "file_count": 177,
+  "legacy_count": 148,
+  "blob_hashes_matched": 177,
+  "truncated": false,
+  "status": "PASS_REMOTE_BLOB_IDENTITY",
+  "visibility": "private",
+  "pr": 2,
+  "base_pr": 1,
+  "merged": false,
+  "scope": "Verification of initial migration head; later CI configuration commits do not change legacy bytes.",
+  "ci_observation": "Initial run 41155925437 passed source-safety; dependency installation was running when this receipt was recorded. Cache now explicitly targets requirements-ci.txt rather than a historical requirements file."
+}
