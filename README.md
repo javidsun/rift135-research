@@ -1,5 +1,7 @@
 # RIFT-135 / SUN Research
 
+**Author** · [Javid Shamsi](https://github.com/javidsun)
+
 Private research workspace for SUN, independent dataset experiments and reproducibility of QQQ forecasts at **1, 3 and 5 trading-day horizons**.
 
 ## Evidence status
@@ -17,3 +19,7 @@ This branch contains the actual training source and synthetic engineering tests;
 
 
 See `docs/SOURCE_MIGRATION.md`, `docs/qa/RESULTS.json` and `manifests/SOURCE_MIGRATION.json` for the current migration evidence.
+
+## Copyright
+
+Copyright © 2026 [Javid Shamsi](https://github.com/javidsun). All rights reserved.
